@@ -13,6 +13,8 @@ cloth, hand planes, gouges, jars of pigment and wood shavings.
 
 - **Model:** Claude Sonnet 5.6, reasoning effort Medium
 - **Mode:** single-shot — one prompt, no follow-ups
+- **Prompt:** shipped verbatim in [`prompt.md`](prompt.md) — the exact text
+  the model received, no edits
 - **Assets:** 100% procedural, no downloads
 - **Time:** ~31 minutes, more than half of it spent on verification — the
   skill ships scripts that check composition guides, exposure and clipping,
