@@ -12,6 +12,6 @@ the live demo link, build details and rebuild instructions.
 
 | Sample | Live demo |
 |---|---|
-| [violin-workshop](violin-workshop/) — a luthier workbench at late afternoon | [Open](https://mouramax.github.io/threejs-samples/violin-workshop/) |
+| [violin-workshop](violin-workshop/) — a luthier workbench at late afternoon | [Open](https://threejs-samples.web.app/violin-workshop/) |
 
 More samples as the tests continue.

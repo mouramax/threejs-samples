@@ -3,7 +3,7 @@
 A luthier workbench at late afternoon: a varnished violin resting on a velvet
 cloth, hand planes, gouges, jars of pigment and wood shavings.
 
-**Live demo:** https://mouramax.github.io/threejs-samples/violin-workshop/
+**Live demo:** https://threejs-samples.web.app/violin-workshop/
 
 | The bench | The instrument |
 |---|---|
