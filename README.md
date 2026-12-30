@@ -10,6 +10,12 @@ is a single-shot build by an LLM — one prompt, no iterations, fully procedural
 varnished violin resting on a velvet cloth, hand planes, gouges, jars of
 pigment and wood shavings.
 
+**Live demo:** https://mouramax.github.io/threejs-samples/violin-workshop/
+
+| The bench | The instrument |
+|---|---|
+| ![The bench](violin-workshop/screenshots/hero.png) | ![The violin](violin-workshop/screenshots/close-view.png) |
+
 - **Model:** Claude Sonnet 5.6, reasoning effort Medium
 - **Mode:** single-shot — one prompt, no follow-ups
 - **Assets:** 100% procedural, no downloads
