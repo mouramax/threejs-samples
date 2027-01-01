@@ -13,5 +13,6 @@ the live demo link, build details and rebuild instructions.
 | Sample | Live demo |
 |---|---|
 | [violin-workshop](violin-workshop/) — a luthier workbench at late afternoon | [Open](https://threejs-samples.web.app/violin-workshop/) |
+| [north-atlantic-lighthouse-storm](north-atlantic-lighthouse-storm/) — a lighthouse on a basalt headland in a North Atlantic storm | [Open](https://threejs-samples.web.app/north-atlantic-lighthouse-storm/) |
 
 More samples as the tests continue.
