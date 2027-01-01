@@ -1,0 +1,27 @@
+{
+  "name": "north-atlantic-lighthouse-storm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lighthouse in a North Atlantic storm: a procedural Three.js WebGPU scene.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "serve": "node tools/serve.mjs"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "@webgpu/types": "^0.1.74",
+    "typescript": "^5",
+    "vite": "^7"
+  }
+}
